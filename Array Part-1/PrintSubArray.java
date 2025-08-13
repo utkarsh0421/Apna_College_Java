@@ -29,6 +29,7 @@ public class PrintSubArray {
         }
         printSubArr(number);
 
+        
         sc.close();
     }
 }
